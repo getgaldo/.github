@@ -1,15 +1,18 @@
-# Mnemo
+# Galdo
 
-> **Long-term memory infrastructure for AI agents.**
-> Hybrid retrieval. Event-sourced. Auditable. Reproducible.
+Galdo automatically writes a step-by-step support guide while an agent solves a ticket. Nobody presses record.
 
-[Website](https://mnemohq.com) · [Docs](https://mnemohq.com/docs) · [npm](https://www.npmjs.com/package/getmnemo) · [PyPI](https://pypi.org/project/getmnemo/)
+An admin picks the sites where Galdo captures automatically. Each person agrees in their own browser first.
 
-> **About the name:** the brand is **Mnemo**, but the package is **`getmnemo`** — `mnemo` was already taken on npm and PyPI. So you `pip install getmnemo` / `npm install getmnemo`. In Python the import module is `mnemo` (installed by the `getmnemo` package).
+A lead approves each guide or SOP before the team sees it.
+
+Read [one guide Galdo wrote automatically](https://getgaldo.com/sample-support-guide) from a demo ticket. More at https://getgaldo.com
 
 ---
 
-## Start in 30 seconds
+## Developer packages (Mnemo)
+
+The package is `getmnemo`, because `mnemo` was already taken on npm and PyPI. In Python the import module is `mnemo`.
 
 ```bash
 # TypeScript / JavaScript            # Python
@@ -37,12 +40,6 @@ MCP server (Claude Desktop, Cursor, Windsurf):
 npx -y getmnemo-mcp
 ```
 
----
-
-## What's shipped today
-
-Everything below is published and installable right now.
-
 ### Core SDKs
 
 | Language | Package | Install |
@@ -65,12 +62,4 @@ Everything below is published and installable right now.
 | Vercel AI SDK | [`getmnemo-vercel-ai`](https://www.npmjs.com/package/getmnemo-vercel-ai) | `npm install getmnemo-vercel-ai` |
 | Mastra | [`getmnemo-mastra`](https://www.npmjs.com/package/getmnemo-mastra) | `npm install getmnemo-mastra` |
 
-More SDKs, connectors, and framework integrations are in progress — they'll be listed here as each one ships and is installable. We'd rather list seven things that work than seventy that don't.
-
----
-
-## Links
-
-- Website & docs — [mnemohq.com](https://mnemohq.com)
-- API — `https://api.mnemohq.com`
-- npm — [npmjs.com/~shhahhussain](https://www.npmjs.com/~shhahhussain)
+API: `https://api.mnemohq.com`
