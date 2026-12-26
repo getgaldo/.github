@@ -1,11 +1,11 @@
 # `.github`
 
-Org-wide GitHub configuration for the [LedgerMem](https://github.com/ledgermem) organization.
+Org-wide GitHub configuration for the [Galdo](https://github.com/getgaldo) organization.
 
 This repo holds:
 
-- **Reusable workflows** — `release.yml`, `node-test.yml`, `python-test.yml`, `docs-deploy.yml`, `publish-npm.yml`, `publish-pypi.yml`. Other repos consume these via `uses: ledgermem/.github/.github/workflows/<name>.yml@main`.
-- **Org profile README** (`profile/README.md`) — what visitors see at https://github.com/ledgermem.
+- **Reusable workflows** — `release.yml`, `node-test.yml`, `python-test.yml`, `docs-deploy.yml`, `publish-npm.yml`, `publish-pypi.yml`. Other repos consume these via `uses: getgaldo/.github/.github/workflows/<name>.yml@main`.
+- **Org profile README** (`profile/README.md`) — what visitors see at https://github.com/getgaldo.
 - **Issue / PR templates** — applied to every repo unless the repo overrides locally.
 - **Dependabot config defaults**.
 
@@ -28,7 +28,7 @@ name: CI
 on: [push, pull_request]
 jobs:
   test:
-    uses: ledgermem/.github/.github/workflows/node-test.yml@main
+    uses: getgaldo/.github/.github/workflows/node-test.yml@main
     with:
       node-versions: '[20, 22]'
 ```

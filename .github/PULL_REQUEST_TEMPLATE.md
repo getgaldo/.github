@@ -19,7 +19,7 @@
 
 - [ ] Conventional commit title (`feat:` / `fix:` / `refactor:` / `docs:` / `test:` / `chore:`)
 - [ ] Tests added or updated
-- [ ] Docs updated (README / docs.proofly.dev / CHANGELOG)
+- [ ] Docs updated (README / CHANGELOG)
 - [ ] No secrets, API keys, or `.env` files committed
 - [ ] No `console.log` / `print(` debug statements
 

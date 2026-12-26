@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Email **security@proofly.dev** with:
+Email **security@getgaldo.com** with:
 
 - A description of the vulnerability
 - Steps to reproduce
@@ -23,9 +23,9 @@ Do **not** open a public GitHub issue.
 
 | Package | Supported |
 | --- | --- |
-| All `@ledgermem/*` SDKs | latest minor + previous minor |
-| `ledgermem-mcp` | latest only |
-| Self-hosted (`ledgermem-enterprise`) | latest two minor releases |
+| `getmnemo` SDKs and adapters | latest minor + previous minor |
+| `getmnemo-mcp` | latest only |
+| Self-hosted Galdo | latest two minor releases |
 
 We publish CVEs via GitHub Security Advisories on the affected repo.
 
